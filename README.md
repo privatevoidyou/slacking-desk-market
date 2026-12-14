@@ -1,4 +1,4 @@
-# Slacking Desk Market / 摸鱼工作台插件市场
+# Slacking Desk Market / 工作台插件市场
 
 [摸鱼工作台](https://github.com/privatevoidyou/slacking-desk)的插件、插件模板和开发文档。壳本身不带任何插件，所有功能都从这里安装。
 
